@@ -1,10 +1,29 @@
-# Music Desktop Widget
+<div align="center">
 
-A customizable desktop music widget built with Tauri, React, TypeScript, and Rust. It presents artwork, track details, progress, and playback controls in a compact always-on-top window while keeping player integrations explicit and local.
+<img src="src-tauri/icons/app-icon.svg" width="88" height="88" alt="Music Desktop Widget icon">
 
-The current release is **Windows-first** and supports three production playback adapters: YTMDesktop Companion, Windows Media Session, and Cider. Linux/MPRIS and macOS support are planned in the [roadmap](./project-tracking/roadmap/0000-roadmap.md).
+<h1>Music Desktop Widget</h1>
 
-> Current version: **3.1.0**. Distribution is portable-only for now; automated GitHub builds and releases are planned but not yet available.
+**Your music, always in view.**
+
+A customizable desktop music widget with artwork, track details, progress and playback controls.<br>A compact always-on-top window with explicit, local player integrations.
+
+[![BUILD PORTABLE](https://img.shields.io/badge/BUILD%20PORTABLE-d83e74?style=for-the-badge&logo=windows&logoColor=white)](#build-from-source)
+
+![Source version v3.1.0](https://img.shields.io/badge/version-v3.1.0-d83e74)
+![Platform Windows](https://img.shields.io/badge/platform-Windows-blue)
+![Playback adapters 3](https://img.shields.io/badge/playback%20adapters-3-d83e74)
+![Tauri 2](https://img.shields.io/badge/Tauri-2-555)
+
+[Highlights](#highlights) · [Playback adapters](#playback-adapter-support) · [Adapter setup](#adapter-setup) · [Build from source](#build-from-source) · [Roadmap](#roadmap-summary)
+
+</div>
+
+---
+
+Built with Tauri, React, TypeScript, and Rust. The current release is **Windows-first** and supports three production playback adapters: YTMDesktop Companion, Windows Media Session, and Cider. Linux/MPRIS and macOS support are planned in the [roadmap](./project-tracking/roadmap/0000-roadmap.md).
+
+> Distribution is portable-only for now; automated GitHub builds and releases are planned but not yet available.
 
 ## Highlights
 
